@@ -207,11 +207,11 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#88](https://github.com/loktrishal-05/CodeKiln/pull/88) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-2. 💪 Opened PR [#88](https://github.com/loktrishal-05/CodeKiln/pull/88) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-3. 🎉 Merged PR [#87](https://github.com/loktrishal-05/CodeKiln/pull/87) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-4. 💪 Opened PR [#87](https://github.com/loktrishal-05/CodeKiln/pull/87) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-5. 🎉 Merged PR [#86](https://github.com/loktrishal-05/CodeKiln/pull/86) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
+1. ℹ️ Assigned issue [#99](https://github.com/loktrishal-05/CodeKiln/issues/99) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
+2. ❗ Opened issue [#99](https://github.com/loktrishal-05/CodeKiln/issues/99) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
+3. 🎉 Merged PR [#98](https://github.com/loktrishal-05/CodeKiln/pull/98) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
+4. 💪 Opened PR [#98](https://github.com/loktrishal-05/CodeKiln/pull/98) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
+5. 🎉 Merged PR [#97](https://github.com/loktrishal-05/CodeKiln/pull/97) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
