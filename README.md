@@ -207,11 +207,11 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#113](https://github.com/loktrishal-05/CodeKiln/issues/113) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-2. ℹ️ Assigned issue [#113](https://github.com/loktrishal-05/CodeKiln/issues/113) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-3. 🗣 Commented on [#111](https://github.com/loktrishal-05/CodeKiln/pull/111#issuecomment-7284617699) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-4. 🎉 Merged PR [#112](https://github.com/loktrishal-05/CodeKiln/pull/112) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
-5. ❌ Closed PR [#111](https://github.com/loktrishal-05/CodeKiln/pull/111) in [loktrishal-05/CodeKiln](https://github.com/loktrishal-05/CodeKiln)
+1. ❗ Opened issue [#9](https://github.com/loktrishal-05/Kosh-AI/issues/9) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+2. ❗ Opened issue [#2](https://github.com/loktrishal-05/Kosh-AI/issues/2) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+3. 🎉 Merged PR [#14](https://github.com/loktrishal-05/Kosh-AI/pull/14) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+4. ℹ️ Assigned PR [#14](https://github.com/loktrishal-05/Kosh-AI/pull/14) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+5. 💪 Opened PR [#14](https://github.com/loktrishal-05/Kosh-AI/pull/14) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
