@@ -1,4 +1,4 @@
-<p align="center"> <a href="https://loktrishal-portfolio.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-cinematic.jpg"><img src="./assets/hero-cinematic.gif" width="100%" alt="Loktrishal K — AI, Data Science and Full Stack. Explore my interactive portfolio."></picture></a> <img src="./assets/typing-emoji.svg" width="100%" alt="AI and Data Science Engineer · Full Stack Developer · Machine Learning, Computer Vision and Analytics">
+<p align="center"> <a href="https://loktrishal-portfolio-cinematic.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-cinematic.jpg"><img src="./assets/hero-cinematic.gif" width="100%" alt="Loktrishal K — AI, Data Science and Full Stack. Explore my interactive portfolio."></picture></a> <img src="./assets/typing-emoji.svg" width="100%" alt="AI and Data Science Engineer · Full Stack Developer · Machine Learning, Computer Vision and Analytics">
 </p>
 
 <div align="center">
@@ -9,7 +9,7 @@
 
 <a href="https://github.com/loktrishal-05?tab=followers"><img src="https://img.shields.io/github/followers/loktrishal-05?label=Followers&style=for-the-badge&color=7DD3FC&labelColor=0B1018" alt="GitHub followers"></a> <a href="https://github.com/loktrishal-05?tab=repositories"><img src="https://img.shields.io/github/stars/loktrishal-05?label=Stars&style=for-the-badge&color=99F6E4&labelColor=0B1018" alt="Stars across my GitHub repositories"></a> <a href="#github-analytics"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/contributions.svg" alt="GitHub contributions in the last 365 days"></a>
 
-<a href="https://loktrishal-portfolio.vercel.app"><img src="https://img.shields.io/badge/Explore_3D_Portfolio-0B1018?style=for-the-badge&logo=threedotjs&logoColor=7DD3FC" alt="Explore my interactive 3D portfolio"></a> <a href="https://www.linkedin.com/in/loktrishal-k-230294376/"><img src="https://img.shields.io/badge/LinkedIn-0B1018?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="Connect on LinkedIn"></a> <a href="mailto:loktrishal.k@gmail.com"><img src="https://img.shields.io/badge/Email-0B1018?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Email Loktrishal"></a>
+<a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="https://img.shields.io/badge/Explore_3D_Portfolio-0B1018?style=for-the-badge&logo=threedotjs&logoColor=7DD3FC" alt="Explore my interactive 3D portfolio"></a> <a href="https://www.linkedin.com/in/loktrishal-k-230294376/"><img src="https://img.shields.io/badge/LinkedIn-0B1018?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="Connect on LinkedIn"></a> <a href="mailto:loktrishal.k@gmail.com"><img src="https://img.shields.io/badge/Email-0B1018?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Email Loktrishal"></a>
 
 [Source motion (MP4)](./assets/orbit-source.mp4)
 
@@ -130,7 +130,7 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 |:--|:--|:--|
 | **Sri Ambal Healthcare** | A hospital website with appointment booking, doctor information and an AI chatbot. | [Source](https://github.com/loktrishal-05/sri-ambal-healthcare) · [Website](https://sri-ambal-healthcare.vercel.app) |
 | **Power BI** | A repository for data visualization work and a Power BI report. | [View repository](https://github.com/loktrishal-05/power-bi) |
-| **3D Portfolio** | My personal portfolio, built with Three.js, GSAP and JavaScript. | [Source](https://github.com/loktrishal-05/loktrishal-portfolio) · [Explore in 3D](https://loktrishal-portfolio.vercel.app) |
+| **3D Portfolio** | My personal portfolio, built with Three.js, GSAP and JavaScript. | [Source](https://github.com/loktrishal-05/loktrishal-portfolio) · [Explore in 3D](https://loktrishal-portfolio-cinematic.vercel.app/) |
 
 </details>
 
@@ -139,7 +139,7 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 
 - **Healthcare & education:** [KinSight](https://github.com/loktrishal-05/kinsight), [Sri Ambal Healthcare](https://github.com/loktrishal-05/sri-ambal-healthcare), [EduNova](https://github.com/loktrishal-05/EduNova).
 - **Agents & decision support:** [Solarda](https://github.com/loktrishal-05/Solar-Da), [Legal Assurance](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench), [NWIS](https://github.com/loktrishal-05/ertmac-nwis).
-- **Science & visualization:** [ExoDetect](https://github.com/loktrishal-05/exoplanet-detection), [Power BI](https://github.com/loktrishal-05/power-bi), [3D Portfolio](https://loktrishal-portfolio.vercel.app).
+- **Science & visualization:** [ExoDetect](https://github.com/loktrishal-05/exoplanet-detection), [Power BI](https://github.com/loktrishal-05/power-bi), [3D Portfolio](https://loktrishal-portfolio-cinematic.vercel.app/).
 
 </details>
 
@@ -224,9 +224,9 @@ I'm interested in conversations about **AI applications, data visualization, ful
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/loktrishal-k-230294376/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0B1018?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="Connect on LinkedIn"></a> <a href="mailto:loktrishal.k@gmail.com"><img src="https://img.shields.io/badge/Start_a_Conversation-0B1018?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Send me an email"></a> <a href="https://loktrishal-portfolio.vercel.app"><img src="https://img.shields.io/badge/Enter_the_3D_Portfolio-0B1018?style=for-the-badge&logo=threedotjs&logoColor=F8FAFC" alt="Enter my interactive 3D portfolio"></a>
+<a href="https://www.linkedin.com/in/loktrishal-k-230294376/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0B1018?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="Connect on LinkedIn"></a> <a href="mailto:loktrishal.k@gmail.com"><img src="https://img.shields.io/badge/Start_a_Conversation-0B1018?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Send me an email"></a> <a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="https://img.shields.io/badge/Enter_the_3D_Portfolio-0B1018?style=for-the-badge&logo=threedotjs&logoColor=F8FAFC" alt="Enter my interactive 3D portfolio"></a>
 </div>
 
-<p align="left"><a href="https://loktrishal-portfolio.vercel.app"><img src="./assets/observatory.gif" width="100%" alt="Curiosity into code. Data into decisions. A luminous galaxy rotates beside the message."></a></p>
+<p align="left"><a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="./assets/observatory.gif" width="100%" alt="Curiosity into code. Data into decisions. A luminous galaxy rotates beside the message."></a></p>
 
 [Back to the top](#)
