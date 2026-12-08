@@ -130,7 +130,7 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 |:--|:--|:--|
 | **Sri Ambal Healthcare** | A hospital website with appointment booking, doctor information and an AI chatbot. | [Source](https://github.com/loktrishal-05/sri-ambal-healthcare) · [Website](https://sri-ambal-healthcare.vercel.app) |
 | **Power BI** | A repository for data visualization work and a Power BI report. | [View repository](https://github.com/loktrishal-05/power-bi) |
-| **3D Portfolio** | My personal portfolio, built with Three.js, GSAP and JavaScript. | [Source](https://github.com/loktrishal-05/loktrishal-portfolio) · [Explore in 3D](https://loktrishal-portfolio-cinematic.vercel.app/) |
+| **3D Portfolio** | My personal portfolio, built with Three.js, GSAP and JavaScript. | [Explore in 3D](https://loktrishal-portfolio-cinematic.vercel.app/) |
 
 </details>
 
