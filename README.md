@@ -207,11 +207,11 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5](https://github.com/loktrishal-05/Kosh-AI/issues/5#issuecomment-7543251082) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-2. 🔒 Closed issue [#3](https://github.com/loktrishal-05/Kosh-AI/issues/3) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-3. 🗣 Commented on [#3](https://github.com/loktrishal-05/Kosh-AI/issues/3#issuecomment-7542609329) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-4. 🎉 Merged PR [#30](https://github.com/loktrishal-05/Kosh-AI/pull/30) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-5. 💪 Opened PR [#30](https://github.com/loktrishal-05/Kosh-AI/pull/30) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+1. 🎉 Merged PR [#59](https://github.com/loktrishal-05/Kosh-AI/pull/59) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+2. 💪 Opened PR [#59](https://github.com/loktrishal-05/Kosh-AI/pull/59) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+3. 🗣 Commented on [#46](https://github.com/loktrishal-05/Kosh-AI/pull/46#issuecomment-7605407971) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+4. 🗣 Commented on [#48](https://github.com/loktrishal-05/Kosh-AI/pull/48#issuecomment-7605384288) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+5. 🗣 Commented on [#46](https://github.com/loktrishal-05/Kosh-AI/pull/46#issuecomment-7605383778) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
