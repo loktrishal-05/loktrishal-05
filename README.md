@@ -207,11 +207,11 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#136](https://github.com/loktrishal-05/Kosh-AI/pull/136#issuecomment-7764755861) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-2. 💪 Opened PR [#147](https://github.com/loktrishal-05/Kosh-AI/pull/147) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-3. 💪 Opened PR [#146](https://github.com/loktrishal-05/Kosh-AI/pull/146) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-4. 💪 Opened PR [#143](https://github.com/loktrishal-05/Kosh-AI/pull/143) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
-5. 🗣 Commented on [#136](https://github.com/loktrishal-05/Kosh-AI/pull/136#issuecomment-7764599325) in [loktrishal-05/Kosh-AI](https://github.com/loktrishal-05/Kosh-AI)
+1. 🎉 Merged PR [#14](https://github.com/loktrishal-05/flakeledger/pull/14) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+2. 💪 Opened PR [#14](https://github.com/loktrishal-05/flakeledger/pull/14) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+3. 🎉 Merged PR [#13](https://github.com/loktrishal-05/flakeledger/pull/13) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+4. 💪 Opened PR [#13](https://github.com/loktrishal-05/flakeledger/pull/13) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+5. 🎉 Merged PR [#12](https://github.com/loktrishal-05/flakeledger/pull/12) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
