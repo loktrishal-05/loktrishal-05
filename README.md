@@ -207,11 +207,11 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#60](https://github.com/loktrishal-05/flakeledger/pull/60) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-2. 💪 Opened PR [#60](https://github.com/loktrishal-05/flakeledger/pull/60) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-3. 🎉 Merged PR [#59](https://github.com/loktrishal-05/flakeledger/pull/59) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-4. 💪 Opened PR [#59](https://github.com/loktrishal-05/flakeledger/pull/59) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-5. 🎉 Merged PR [#58](https://github.com/loktrishal-05/flakeledger/pull/58) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+1. 💪 Opened PR [#82](https://github.com/loktrishal-05/flakeledger/pull/82) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+2. 🎉 Merged PR [#81](https://github.com/loktrishal-05/flakeledger/pull/81) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+3. 💪 Opened PR [#81](https://github.com/loktrishal-05/flakeledger/pull/81) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+4. 🎉 Merged PR [#80](https://github.com/loktrishal-05/flakeledger/pull/80) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+5. 💪 Opened PR [#80](https://github.com/loktrishal-05/flakeledger/pull/80) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
