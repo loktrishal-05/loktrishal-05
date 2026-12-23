@@ -80,7 +80,7 @@ def render_dashboard(destination, repositories, days, current, longest, stamp):
         width, height = (520, 900) if mobile else (1000, 490)
         svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
                '<title id="title">GitHub engineering dashboard</title>',
-               '<desc id="desc">Real contribution totals and streaks, a dimensional language ring, and extruded weekly contribution bars. Values are refreshed daily.</desc>',
+               '<desc id="desc">Real contribution totals and streaks, a dimensional language ring, and extruded weekly contribution bars. GitHub Actions refreshes these values every six hours.</desc>',
                '<defs><linearGradient id="metal" x2=".2" y2="1"><stop stop-color="#243747"/><stop offset=".4" stop-color="#13212F"/><stop offset="1" stop-color="#0B141F"/></linearGradient><linearGradient id="bar" x2="1" y2=".3"><stop stop-color="#79A8C2"/><stop offset=".5" stop-color="#ACCDDF"/><stop offset="1" stop-color="#5B839E"/></linearGradient><radialGradient id="sky"><stop stop-color="#172D40"/><stop offset="1" stop-color="#080E16"/></radialGradient></defs>',
                f'<rect x="2" y="6" width="{width-4}" height="{height-8}" rx="18" fill="#010408"/>',
                f'<rect x=".5" y=".5" width="{width-8}" height="{height-12}" rx="18" fill="url(#sky)" stroke="#3B5267"/>',
