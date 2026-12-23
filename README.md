@@ -1,83 +1,166 @@
-# Loktrishal K
+<p align="center"> <a href="https://loktrishal-portfolio-cinematic.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-cinematic.jpg"><img src="./assets/hero-cinematic.gif" width="100%" alt="Loktrishal K — AI, Data Science and Full Stack. Explore my interactive portfolio."></picture></a> <img src="./assets/typing-emoji.svg" width="100%" alt="AI and Data Science Engineer · Full Stack Developer · Machine Learning, Computer Vision and Analytics">
+</p>
 
-**AI & Data Science Engineer · Full Stack Developer · Chennai, India**
+<div align="center">
 
-I build tools for AI coding-agent evaluation and CI reliability, and bring applied machine learning into products people can use. I verify results with reproducible runs, keep evidence linked to decisions, and build in human review where decisions carry consequences.
+### Building intelligent systems. Making complex data useful.
 
-[3D portfolio](https://loktrishal-portfolio-cinematic.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/loktrishal-k-230294376/) · [Email](mailto:loktrishal.k@gmail.com)
+**Chennai, India** · AI & Data Science · Full Stack Development
 
-<a href="#github-analytics"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/output/profile-stats.svg" width="100%" alt="GitHub contributions over 365 days and stars on public repositories, sourced from GitHub"></a>
+<a href="https://github.com/loktrishal-05?tab=followers"><img src="https://img.shields.io/github/followers/loktrishal-05?label=Followers&style=for-the-badge&color=7DD3FC&labelColor=0B1018" alt="GitHub followers"></a> <a href="https://github.com/loktrishal-05?tab=repositories"><img src="https://img.shields.io/github/stars/loktrishal-05?label=Stars&style=for-the-badge&color=99F6E4&labelColor=0B1018" alt="Stars across my GitHub repositories"></a> <a href="#github-analytics"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/contributions.svg" alt="GitHub contributions in the last 365 days"></a>
 
-## Featured projects
+<a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="https://img.shields.io/badge/Explore_3D_Portfolio-0B1018?style=for-the-badge&logo=threedotjs&logoColor=7DD3FC" alt="Explore my interactive 3D portfolio"></a> <a href="https://www.linkedin.com/in/loktrishal-k-230294376/"><img src="https://img.shields.io/badge/LinkedIn-0B1018?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="Connect on LinkedIn"></a> <a href="mailto:loktrishal.k@gmail.com"><img src="https://img.shields.io/badge/Email-0B1018?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Email Loktrishal"></a>
+
+[Source motion (MP4)](./assets/orbit-source.mp4)
+
+[About](#about-me) · [Projects](#featured-projects) · [Toolbox](#technical-toolbox) · [GitHub Analytics](#github-analytics) · [3D Contributions](#3d-contribution-landscape) · [Connect](#lets-connect)
+
+</div>
+
+---
+
+## About me
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/flakeledger"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-flakeledger.jpg" width="100%" alt="Cyan replay trace crossing a rack of test modules"></a><br>
-<strong><a href="https://github.com/loktrishal-05/flakeledger">FlakeLedger</a></strong><br>
-<sub>TypeScript · Node.js · SonarQube</sub>
-<p>Finds intermittent tests, replays failures to verify proposed fixes, and records the evidence.</p>
-<a href="https://github.com/loktrishal-05/flakeledger/tree/main/runs/official-6h-2026-12-17">Run evidence</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/CodeKiln"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-codekiln.jpg" width="100%" alt="Copper-lit test kiln and modular inspection gates"></a><br>
-<strong><a href="https://github.com/loktrishal-05/CodeKiln">CodeKiln</a></strong><br>
-<sub>Python · Docker · Harbor</sub>
-<p>Builds and verifies benchmark tasks for AI coding agents against real repositories.</p>
-<a href="https://github.com/loktrishal-05/CodeKiln#results">Benchmark results</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/ertmac-nwis"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-nwis.jpg" width="100%" alt="Layered geological cutaway with offset wells"></a><br>
-<strong><a href="https://github.com/loktrishal-05/ertmac-nwis">eRTMAC-NWIS</a></strong><br>
-<sub>FastAPI · React · PostGIS · LangGraph</sub>
-<p>Explores nearby wells using synthetic records and replayed telemetry for engineer review.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/kinsight"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-kinsight.jpg" width="100%" alt="Frosted figures and a turquoise DNA helix"></a><br>
-<strong><a href="https://github.com/loktrishal-05/kinsight">KinSight</a></strong><br>
-<sub>Next.js · TypeScript · FastAPI</sub>
-<p>Explains fictional carrier-screening results in seven languages and helps people prepare for counselling.</p>
-<a href="https://kinsight-five.vercel.app/">Live demo</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/Solar-Da"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-solarda.jpg" width="100%" alt="Crop rows and a weather sensor"></a><br>
-<strong><a href="https://github.com/loktrishal-05/Solar-Da">Solarda</a></strong><br>
-<sub>TypeScript · Python · LangGraph · Docker</sub>
-<p>Screens farm-agent recommendations through deterministic rules and agronomist review.</p>
-<a href="https://solarda.vercel.app/">Web preview</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/exoplanet-detection"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-exodetect.jpg" width="100%" alt="Planet transiting a star above a light curve"></a><br>
-<strong><a href="https://github.com/loktrishal-05/exoplanet-detection">ExoDetect</a></strong><br>
-<sub>Python · XGBoost · ONNX Runtime Web</sub>
-<p>Detects candidates in Kepler light curves and runs the trained model in the browser.</p>
-<a href="https://exodetect-isro-bah.netlify.app/">Live demo</a>
+<td width="25%" align="center" valign="middle"><img src="./assets/portrait.png" width="180" alt="Loktrishal K — professional headshot on a white background"></td>
+<td width="75%" valign="middle">
+
+### Loktrishal K
+**AI & Data Science Engineer · Full Stack Developer**
+
+Chennai, India
+
+I connect machine learning, analytical modeling and thoughtful interfaces to build systems people can understand and use.
+
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
+- **AI & machine learning:** computer vision, classification, forecasting and grounded AI applications.
+- **Data & analytics:** turning raw data into useful features, clear visualizations and evidence.
+- **Full stack:** Python services, TypeScript interfaces, databases and deployment workflows.
+- **Engineering values:** privacy, reproducibility, traceable decisions and human oversight.
+- **Recent work:** healthcare education, agricultural agents, exoplanet detection and decision-support prototypes.
 
-- [Legal & Regulatory Assurance Platform](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench) · Evidence-backed contract and compliance workflows.
-- [EduNova](https://github.com/loktrishal-05/EduNova) · Interactive 3D science-learning worlds.
-- [Sri Ambal Healthcare](https://github.com/loktrishal-05/sri-ambal-healthcare) · Hospital website and appointment booking.
-- [Power BI](https://github.com/loktrishal-05/power-bi) · Data visualization reports.
-- [3D Portfolio](https://loktrishal-portfolio-cinematic.vercel.app/) · Interactive Three.js portfolio.
+I enjoy the whole path from a difficult question to a working product: exploring the data, building the model, shaping the interface and testing how the pieces behave together.
+
+<details>
+<summary><b>A little more about how I work</b></summary>
+
+```python
+class Loktrishal:
+    role = "AI & Data Science Engineer | Full Stack Developer"
+    location = "Chennai, India"
+    focus = ["Machine Learning", "Computer Vision", "Data Visualization"]
+    build_with = ["Python", "TypeScript", "React", "FastAPI", "Flutter"]
+    care_about = ["Privacy", "Evidence", "Clear Interfaces", "Human Oversight"]
+    approach = "Understand → Build → Evaluate → Improve"
+```
+
+**What connects my projects:** useful intelligence, understandable outputs and clear boundaries between a demo, a model prediction and a real-world decision.
+
+</details>
+
+## Featured projects
+
+<p><a href="https://github.com/loktrishal-05/kinsight"><img src="./assets/project-kinsight-3d.jpg" width="100%" alt="Conceptual 3D illustration of DNA and family counselling"></a></p>
+
+**Next.js · TypeScript · Multilingual UI**
+
+A multilingual navigator that explains inherited-risk screening in plain language and keeps genetic counselling in the loop. Built as a **fictional healthcare demo** with synthetic people and results.
+
+[Explore source](https://github.com/loktrishal-05/kinsight) · [Try the demo](https://kinsight-five.vercel.app)
+
+---
+
+<p><a href="https://github.com/loktrishal-05/Solar-Da"><img src="./assets/project-solarda-3d.jpg" width="100%" alt="Conceptual 3D illustration of precision agriculture, plants and sensors"></a></p>
+
+**TypeScript · Python · Gemini · Docker**
+
+Safety-gated farm agents, a multilingual assistant, plant-disease vision and sensor forecasting. Uses **replayed data** and a deterministic safety engine to check proposed actions.
+
+[Explore source](https://github.com/loktrishal-05/Solar-Da) · [View the UI preview](https://solarda.vercel.app)
+
+---
+
+<p><a href="https://github.com/loktrishal-05/exoplanet-detection"><img src="./assets/project-exodetect-3d.jpg" width="100%" alt="Conceptual 3D illustration of an exoplanet transit and light curve"></a></p>
+
+**Python · XGBoost · ONNX**
+
+Exoplanet candidate detection from noisy Kepler light curves, using transit features and a calibrated classifier. Built for **ISRO Bhartiya Antariksh Hackathon 2026**.
+
+[Explore source](https://github.com/loktrishal-05/exoplanet-detection) · [Try the demo](https://exodetect-isro-bah.netlify.app)
+
+---
+
+<p><a href="https://github.com/loktrishal-05/legal-compliance-regulatory-workbench"><img src="./assets/project-legal-3d.jpg" width="100%" alt="Conceptual 3D illustration of contracts, evidence and balance scales"></a></p>
+
+**FastAPI · React · PostgreSQL**
+
+Contract intelligence, regulatory change and compliance workflows connecting documents, interpretations and accountable decisions. **In development**, with source checkpoints documented.
+
+[Explore source](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench) · [Read the architecture](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench#system-design)
+
+---
+
+<p><a href="https://github.com/loktrishal-05/ertmac-nwis"><img src="./assets/project-nwis-3d.jpg" width="100%" alt="Conceptual 3D illustration of a geological cutaway and nearby wells"></a></p>
+
+**FastAPI · React · PostGIS · LangGraph**
+
+Nearby-well intelligence and advisory drilling support. The prototype uses **synthetic data and replayed telemetry**, with a human decision-maker.
+
+[Explore source](https://github.com/loktrishal-05/ertmac-nwis) · [Read the prototype scope](https://github.com/loktrishal-05/ertmac-nwis#-problem)
+
+---
+
+<p><a href="https://github.com/loktrishal-05/EduNova"><img src="./assets/project-edunova-3d.jpg" width="100%" alt="Conceptual 3D illustration of biology, chemistry and physics worlds"></a></p>
+
+**Next.js · Three.js · React Three Fiber · GSAP**
+
+A gamified science-learning platform with biology, chemistry and physics worlds, 3D visuals, video quests and learning-progress interfaces.
+
+[Explore source](https://github.com/loktrishal-05/EduNova) · [Visit the project](https://edu-nova-dun.vercel.app)
+
+
+<details>
+<summary><b>More projects: developer tools, healthcare web, analytics and creative development</b></summary>
+
+| Project | What I built | Explore |
+|:--|:--|:--|
+| **FlakeLedger** | Replays flaky tests and verifies fixes before review. | [Source](https://github.com/loktrishal-05/flakeledger) · [Run evidence](https://github.com/loktrishal-05/flakeledger/tree/main/runs/official-6h-2026-12-17) |
+| **CodeKiln** | Builds and validates coding-agent benchmarks from real repositories. | [Source](https://github.com/loktrishal-05/CodeKiln) · [Results](https://github.com/loktrishal-05/CodeKiln#results) |
+| **Sri Ambal Healthcare** | A hospital website with appointment booking, doctor information and an AI chatbot. | [Source](https://github.com/loktrishal-05/sri-ambal-healthcare) · [Website](https://sri-ambal-healthcare.vercel.app) |
+| **Power BI** | A repository for data visualization work and a Power BI report. | [View repository](https://github.com/loktrishal-05/power-bi) |
+| **3D Portfolio** | My personal portfolio, built with Three.js, GSAP and JavaScript. | [Explore in 3D](https://loktrishal-portfolio-cinematic.vercel.app/) |
+
+</details>
+
+<details>
+<summary><b>Explore projects by domain</b></summary>
+
+- **Developer tools:** [FlakeLedger](https://github.com/loktrishal-05/flakeledger), [CodeKiln](https://github.com/loktrishal-05/CodeKiln).
+- **Healthcare & education:** [KinSight](https://github.com/loktrishal-05/kinsight), [Sri Ambal Healthcare](https://github.com/loktrishal-05/sri-ambal-healthcare), [EduNova](https://github.com/loktrishal-05/EduNova).
+- **Agents & decision support:** [Solarda](https://github.com/loktrishal-05/Solar-Da), [Legal Assurance](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench), [NWIS](https://github.com/loktrishal-05/ertmac-nwis).
+- **Science & visualization:** [ExoDetect](https://github.com/loktrishal-05/exoplanet-detection), [Power BI](https://github.com/loktrishal-05/power-bi), [3D Portfolio](https://loktrishal-portfolio-cinematic.vercel.app/).
 
 </details>
 
 ## Technical toolbox
 
-**AI & data** · Python, scikit-learn, XGBoost, ONNX Runtime, LangGraph, OpenCV, Pandas, Power BI
+### 💻 Languages & App Development
 
-**Full stack** · TypeScript, React, Next.js, FastAPI, PostgreSQL, PostGIS, Three.js
+<p><img src="./assets/toolbox-build.png" width="100%" alt="Python, TypeScript, JavaScript, Dart, HTML, CSS, React, Next.js, Node.js, Tailwind CSS, Flutter and Three.js"></p>
 
-**Testing & delivery** · Node.js, Docker, Harbor, SonarQube, GitHub Actions
+### 🧠 AI, Data & APIs
+
+<p><img src="./assets/toolbox-ai.png" width="100%" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Flask, PostgreSQL, MySQL and MongoDB"></p>
+
+**Analytics & AI tools:** Power BI · Pandas · NumPy · Jupyter · Gemini
+
+### ☁️ Cloud, Delivery & Design
+
+<p><img src="./assets/toolbox-delivery.png" width="100%" alt="Supabase, Firebase, Vercel, Docker, Git, GitHub, GitHub Actions, VS Code and Figma"></p>
 
 ## GitHub analytics
 
@@ -86,12 +169,28 @@ I build tools for AI coding-agent evaluation and CI reliability, and bring appli
   <img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/dashboard.svg" width="100%" alt="Dimensional GitHub dashboard: contributions, streaks, public repository languages and the last eight weeks of activity">
 </picture>
 
-**GitHub Actions refreshes these statistics every six hours.** Contributions follow the calendar visible to the workflow. Stars and repository languages cover public non-fork repositories. Streaks use the last 365 days in UTC.
+**Live GitHub data, refreshed every six hours.** The ring counts primary languages across public non-fork repositories. Streaks cover the last 365 days in UTC; the latest contribution week is partial.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/cards/analytics-depth-mobile.svg">
+  <img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/cards/analytics-depth.svg" width="100%" alt="Dimensional language-by-commit ring and extruded time-of-day contribution bars">
+</picture>
 
 <details>
-<summary><b>Contribution visualizations</b></summary>
+<summary><b>Full metrics and contribution timeline</b></summary>
 
-### 3D contribution landscape
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/cards/metrics-depth-mobile.svg">
+  <img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/cards/metrics-depth.svg" width="100%" alt="GitHub stars, commits, pull requests, issues and repository language distribution">
+</picture>
+
+<p><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/cards/0-profile-details.svg" width="100%" alt="GitHub contribution activity timeline"></p>
+
+</details>
+
+
+
+## 3D contribution landscape
 
 <p align="center">
 <picture>
@@ -101,14 +200,12 @@ I build tools for AI coding-agent evaluation and CI reliability, and bring appli
 
 <div align="center"><sub>A growing 3D view of my contribution history · adapts to your GitHub light or dark theme</sub></div>
 
-### Contribution snake
+## Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/github-snake.svg"> <img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/output/github-snake-dark.svg" width="100%" alt="A white and ice-blue snake traverses my GitHub contributions">
 </picture>
-
-</details>
 
 ## Recent public activity
 
@@ -120,17 +217,19 @@ I build tools for AI coding-agent evaluation and CI reliability, and bring appli
 5. 🎉 Merged PR [#106](https://github.com/loktrishal-05/flakeledger/pull/106) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
 <!--END_SECTION:activity-->
 
-<sub>Activity and contribution graphics refresh through GitHub Actions.</sub>
+<sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
 
 ---
 
 ## Let's connect
 
-I'm interested in **AI agent evaluation, test reliability, applied machine learning, and full stack engineering**.
+I'm interested in conversations about **AI applications, data visualization, full stack engineering and thoughtful product experiences**.
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/loktrishal-k-230294376/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0B1018?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="Connect on LinkedIn"></a> <a href="mailto:loktrishal.k@gmail.com"><img src="https://img.shields.io/badge/Start_a_Conversation-0B1018?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Send me an email"></a> <a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="https://img.shields.io/badge/Enter_the_3D_Portfolio-0B1018?style=for-the-badge&logo=threedotjs&logoColor=F8FAFC" alt="Enter my interactive 3D portfolio"></a>
 </div>
+
+<p align="left"><a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="./assets/observatory.gif" width="100%" alt="Curiosity into code. Data into decisions. A luminous galaxy rotates beside the message."></a></p>
 
 [Back to the top](#)
