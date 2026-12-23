@@ -41,7 +41,7 @@ I connect machine learning, analytical modeling and thoughtful interfaces to bui
 - **Data & analytics:** turning raw data into useful features, clear visualizations and evidence.
 - **Full stack:** Python services, TypeScript interfaces, databases and deployment workflows.
 - **Engineering values:** privacy, reproducibility, traceable decisions and human oversight.
-- **Recent work:** healthcare education, agricultural agents, exoplanet detection and decision-support prototypes.
+- **Recent work:** test reliability, coding-agent benchmarks, healthcare education, agricultural agents and exoplanet detection.
 
 I enjoy the whole path from a difficult question to a working product: exploring the data, building the model, shaping the interface and testing how the pieces behave together.
 
@@ -64,47 +64,27 @@ class Loktrishal:
 
 ## Featured projects
 
-<p><a href="https://github.com/loktrishal-05/kinsight"><img src="./assets/project-kinsight-3d.jpg" width="100%" alt="Conceptual 3D illustration of DNA and family counselling"></a></p>
+<p><a href="https://github.com/loktrishal-05/flakeledger"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/project-flakeledger-3d.jpg" width="100%" alt="FlakeLedger — a failed test replays across the pages of a glass ledger"></a></p>
 
-**Next.js · TypeScript · Multilingual UI**
+**TypeScript · Node.js · SonarQube**
 
-A multilingual navigator that explains inherited-risk screening in plain language and keeps genetic counselling in the loop. Built as a **fictional healthcare demo** with synthetic people and results.
+Finds flaky tests and replays failures to verify proposed fixes. A **6-hour 25-minute run** logged 71,098 test attempts and recovered from a crash without duplicating an attempt.
 
-[Explore source](https://github.com/loktrishal-05/kinsight) · [Try the demo](https://kinsight-five.vercel.app)
-
----
-
-<p><a href="https://github.com/loktrishal-05/Solar-Da"><img src="./assets/project-solarda-3d.jpg" width="100%" alt="Conceptual 3D illustration of precision agriculture, plants and sensors"></a></p>
-
-**TypeScript · Python · Gemini · Docker**
-
-Safety-gated farm agents, a multilingual assistant, plant-disease vision and sensor forecasting. Uses **replayed data** and a deterministic safety engine to check proposed actions.
-
-[Explore source](https://github.com/loktrishal-05/Solar-Da) · [View the UI preview](https://solarda.vercel.app)
+[Explore source](https://github.com/loktrishal-05/flakeledger) · [Read the run report](https://github.com/loktrishal-05/flakeledger/tree/main/runs/official-6h-2026-12-17)
 
 ---
 
-<p><a href="https://github.com/loktrishal-05/exoplanet-detection"><img src="./assets/project-exodetect-3d.jpg" width="100%" alt="Conceptual 3D illustration of an exoplanet transit and light curve"></a></p>
+<p><a href="https://github.com/loktrishal-05/CodeKiln"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/project-codekiln-3d.jpg" width="100%" alt="CodeKiln — a glowing code chip emerges from a kiln for inspection"></a></p>
 
-**Python · XGBoost · ONNX**
+**Python · Docker · Harbor**
 
-Exoplanet candidate detection from noisy Kepler light curves, using transit features and a calibrated classifier. Built for **ISRO Bhartiya Antariksh Hackathon 2026**.
+Builds benchmark tasks for AI coding agents from real repositories. In a run on **Click 8.5.1**, five of eight candidates passed validation, including checks against deliberately incorrect solutions.
 
-[Explore source](https://github.com/loktrishal-05/exoplanet-detection) · [Try the demo](https://exodetect-isro-bah.netlify.app)
-
----
-
-<p><a href="https://github.com/loktrishal-05/legal-compliance-regulatory-workbench"><img src="./assets/project-legal-3d.jpg" width="100%" alt="Conceptual 3D illustration of contracts, evidence and balance scales"></a></p>
-
-**FastAPI · React · PostgreSQL**
-
-Contract intelligence, regulatory change and compliance workflows connecting documents, interpretations and accountable decisions. **In development**, with source checkpoints documented.
-
-[Explore source](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench) · [Read the architecture](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench#system-design)
+[Explore source](https://github.com/loktrishal-05/CodeKiln) · [View benchmark results](https://github.com/loktrishal-05/CodeKiln#results)
 
 ---
 
-<p><a href="https://github.com/loktrishal-05/ertmac-nwis"><img src="./assets/project-nwis-3d.jpg" width="100%" alt="Conceptual 3D illustration of a geological cutaway and nearby wells"></a></p>
+<p><a href="https://github.com/loktrishal-05/ertmac-nwis"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/project-nwis-3d.jpg" width="100%" alt="Conceptual 3D illustration of a geological cutaway and nearby wells"></a></p>
 
 **FastAPI · React · PostGIS · LangGraph**
 
@@ -114,22 +94,42 @@ Nearby-well intelligence and advisory drilling support. The prototype uses **syn
 
 ---
 
-<p><a href="https://github.com/loktrishal-05/EduNova"><img src="./assets/project-edunova-3d.jpg" width="100%" alt="Conceptual 3D illustration of biology, chemistry and physics worlds"></a></p>
+<p><a href="https://github.com/loktrishal-05/kinsight"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/project-kinsight-3d.jpg" width="100%" alt="Conceptual 3D illustration of DNA and family counselling"></a></p>
 
-**Next.js · Three.js · React Three Fiber · GSAP**
+**Next.js · TypeScript · Multilingual UI**
 
-A gamified science-learning platform with biology, chemistry and physics worlds, 3D visuals, video quests and learning-progress interfaces.
+A multilingual navigator that explains inherited-risk screening in plain language and keeps genetic counselling in the loop. Built as a **fictional healthcare demo** with synthetic people and results.
 
-[Explore source](https://github.com/loktrishal-05/EduNova) · [Visit the project](https://edu-nova-dun.vercel.app)
+[Explore source](https://github.com/loktrishal-05/kinsight) · [Try the demo](https://kinsight-five.vercel.app)
+
+---
+
+<p><a href="https://github.com/loktrishal-05/Solar-Da"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/project-solarda-3d.jpg" width="100%" alt="Conceptual 3D illustration of precision agriculture, plants and sensors"></a></p>
+
+**TypeScript · Python · Gemini · Docker**
+
+Safety-gated farm agents, a multilingual assistant, plant-disease vision and sensor forecasting. Uses **replayed data** and a deterministic safety engine to check proposed actions.
+
+[Explore source](https://github.com/loktrishal-05/Solar-Da) · [View the UI preview](https://solarda.vercel.app)
+
+---
+
+<p><a href="https://github.com/loktrishal-05/exoplanet-detection"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/project-exodetect-3d.jpg" width="100%" alt="Conceptual 3D illustration of an exoplanet transit and light curve"></a></p>
+
+**Python · XGBoost · ONNX**
+
+Exoplanet candidate detection from noisy Kepler light curves, using transit features and a calibrated classifier. Built for **ISRO Bhartiya Antariksh Hackathon 2026**.
+
+[Explore source](https://github.com/loktrishal-05/exoplanet-detection) · [Try the demo](https://exodetect-isro-bah.netlify.app)
 
 
 <details>
-<summary><b>More projects: developer tools, healthcare web, analytics and creative development</b></summary>
+<summary><b>More projects: compliance, education, healthcare, analytics and creative development</b></summary>
 
 | Project | What I built | Explore |
 |:--|:--|:--|
-| **FlakeLedger** | Replays flaky tests and verifies fixes before review. | [Source](https://github.com/loktrishal-05/flakeledger) · [Run evidence](https://github.com/loktrishal-05/flakeledger/tree/main/runs/official-6h-2026-12-17) |
-| **CodeKiln** | Builds and validates coding-agent benchmarks from real repositories. | [Source](https://github.com/loktrishal-05/CodeKiln) · [Results](https://github.com/loktrishal-05/CodeKiln#results) |
+| **Legal Assurance** | Contract and regulatory review with traceable evidence. | [Source](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench) · [Architecture](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench#system-design) |
+| **EduNova** | Interactive 3D science worlds with video quests and quizzes. | [Source](https://github.com/loktrishal-05/EduNova) · [Visit the project](https://edu-nova-dun.vercel.app) |
 | **Sri Ambal Healthcare** | A hospital website with appointment booking, doctor information and an AI chatbot. | [Source](https://github.com/loktrishal-05/sri-ambal-healthcare) · [Website](https://sri-ambal-healthcare.vercel.app) |
 | **Power BI** | A repository for data visualization work and a Power BI report. | [View repository](https://github.com/loktrishal-05/power-bi) |
 | **3D Portfolio** | My personal portfolio, built with Three.js, GSAP and JavaScript. | [Explore in 3D](https://loktrishal-portfolio-cinematic.vercel.app/) |
@@ -150,17 +150,17 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 
 ### 💻 Languages & App Development
 
-<p><img src="./assets/toolbox-build.png" width="100%" alt="Python, TypeScript, JavaScript, Dart, HTML, CSS, React, Next.js, Node.js, Tailwind CSS, Flutter and Three.js"></p>
+<p><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/toolbox-build.png" width="100%" alt="Python, TypeScript, JavaScript, Dart, HTML, CSS, React, Next.js, Node.js, Tailwind CSS, Flutter and Three.js"></p>
 
 ### 🧠 AI, Data & APIs
 
-<p><img src="./assets/toolbox-ai.png" width="100%" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Flask, PostgreSQL, MySQL and MongoDB"></p>
+<p><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/toolbox-ai.png" width="100%" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Flask, PostgreSQL, MySQL and MongoDB"></p>
 
 **Analytics & AI tools:** Power BI · Pandas · NumPy · Jupyter · Gemini
 
 ### ☁️ Cloud, Delivery & Design
 
-<p><img src="./assets/toolbox-delivery.png" width="100%" alt="Supabase, Firebase, Vercel, Docker, Git, GitHub, GitHub Actions, VS Code and Figma"></p>
+<p><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/toolbox-delivery.png" width="100%" alt="Supabase, Firebase, Vercel, Docker, Git, GitHub, GitHub Actions, VS Code and Figma"></p>
 
 ## GitHub analytics
 
@@ -230,6 +230,6 @@ I'm interested in conversations about **AI applications, data visualization, ful
 <a href="https://www.linkedin.com/in/loktrishal-k-230294376/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0B1018?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="Connect on LinkedIn"></a> <a href="mailto:loktrishal.k@gmail.com"><img src="https://img.shields.io/badge/Start_a_Conversation-0B1018?style=for-the-badge&logo=gmail&logoColor=99F6E4" alt="Send me an email"></a> <a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="https://img.shields.io/badge/Enter_the_3D_Portfolio-0B1018?style=for-the-badge&logo=threedotjs&logoColor=F8FAFC" alt="Enter my interactive 3D portfolio"></a>
 </div>
 
-<p align="left"><a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="./assets/observatory.gif" width="100%" alt="Curiosity into code. Data into decisions. A luminous galaxy rotates beside the message."></a></p>
+<p align="left"><a href="https://loktrishal-portfolio-cinematic.vercel.app/"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/observatory.gif" width="100%" alt="Curiosity into code. Data into decisions. A luminous galaxy rotates beside the message."></a></p>
 
 [Back to the top](#)
