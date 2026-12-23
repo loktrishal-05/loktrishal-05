@@ -2,7 +2,7 @@ name: Profile assets
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -53,7 +53,7 @@ jobs:
           cp profile-summary-card-output/github_dark/*.svg dist/cards/
           python scripts/dimensionalize_cards.py dist/cards
 
-      - name: Generate contribution streak card
+      - name: Generate GitHub statistics and contribution cards
         run: python scripts/render_streak.py dist/streak.svg
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

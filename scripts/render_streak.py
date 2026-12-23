@@ -30,7 +30,7 @@ start = now - timedelta(days=364)
 query = '''query($from:DateTime!,$to:DateTime!){
   user(login:"loktrishal-05"){
     repositories(first:100,privacy:PUBLIC,isFork:false,ownerAffiliations:OWNER){
-      totalCount nodes{primaryLanguage{name}}
+      totalCount nodes{stargazerCount primaryLanguage{name}}
     }
     contributionsCollection(from:$from,to:$to){
       contributionCalendar{weeks{contributionDays{date contributionCount}}}
@@ -67,15 +67,24 @@ svg += [f'<text x="450" y="182" font-size="12" fill="#94A3B8">GitHub contributio
 destination = Path(sys.argv[1])
 destination.parent.mkdir(parents=True, exist_ok=True)
 destination.write_text("\n".join(svg) + "\n", encoding="utf-8")
-badge = f'''<svg xmlns="http://www.w3.org/2000/svg" width="185" height="28" role="img" aria-label="Contributions in the last 365 days: {sum(counts):,}">
-<title>Contributions in the last 365 days: {sum(counts):,}</title>
-<path fill="#0B1018" d="M0 0h135v28H0z"/><path fill="#E2E8F0" d="M135 0h50v28h-50z"/>
-<g font-family="Verdana,Arial,sans-serif" text-anchor="middle" font-weight="700">
-<text x="67.5" y="18" fill="#FFF" font-size="9.5" letter-spacing="1">CONTRIBUTIONS</text>
-<text x="160" y="18" fill="#0B1018" font-size="10.5">{sum(counts):,}</text></g></svg>'''
-(destination.parent / "contributions.svg").write_text(badge, encoding="utf-8")
 repositories = data["data"]["user"]["repositories"]
-# shortcut: the language chart covers up to 100 public repositories; paginate before exceeding 100.
-assert repositories["totalCount"] <= 100, "Add repository pagination before publishing a partial dashboard"
+# shortcut: paginate before the profile owns more than 100 public non-fork repositories.
+assert len(repositories["nodes"]) == repositories["totalCount"], "Cannot publish partial repository stats"
+stars = sum(repo["stargazerCount"] for repo in repositories["nodes"])
+contributions = sum(counts)
+stats = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 124" role="img" aria-labelledby="title">
+<title id="title">{contributions:,} contributions in the last 365 days and {stars:,} stars on public non-fork repositories</title>
+<rect width="720" height="124" rx="12" fill="#0D1117"/>
+<path d="M360 18v65" stroke="#30363D"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<g fill="#F0F6FC" font-size="33" font-weight="700">
+<text x="180" y="50">{contributions:,}</text><text x="540" y="50">{stars:,}</text>
+</g>
+<g fill="#A9CDFA" font-size="15">
+<text x="180" y="75">Contributions · last 365 days</text><text x="540" y="75">Stars · public non-fork repos</text>
+</g>
+<text x="360" y="106" fill="#9DA7B3" font-size="12">GitHub · {now:%d %b %Y, %H:%M} UTC</text>
+</g></svg>'''
+(destination.parent / "profile-stats.svg").write_text(stats, encoding="utf-8")
 render_dashboard(destination.parent, repositories["nodes"], days, current, longest, now.date())
 print(f"Verified streak card: {current} current, {longest} longest in window")
