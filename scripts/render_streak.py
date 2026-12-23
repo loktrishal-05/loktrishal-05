@@ -72,6 +72,13 @@ repositories = data["data"]["user"]["repositories"]
 assert len(repositories["nodes"]) == repositories["totalCount"], "Cannot publish partial repository stats"
 stars = sum(repo["stargazerCount"] for repo in repositories["nodes"])
 contributions = sum(counts)
+badge = f'''<svg xmlns="http://www.w3.org/2000/svg" width="185" height="28" role="img" aria-label="Contributions in the last 365 days: {contributions:,}">
+<title>Contributions in the last 365 days: {contributions:,}</title>
+<path fill="#0B1018" d="M0 0h135v28H0z"/><path fill="#E2E8F0" d="M135 0h50v28h-50z"/>
+<g font-family="Verdana,Arial,sans-serif" text-anchor="middle" font-weight="700">
+<text x="67.5" y="18" fill="#FFF" font-size="9.5" letter-spacing="1">CONTRIBUTIONS</text>
+<text x="160" y="18" fill="#0B1018" font-size="10.5">{contributions:,}</text></g></svg>'''
+(destination.parent / "contributions.svg").write_text(badge, encoding="utf-8")
 stats = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 124" role="img" aria-labelledby="title">
 <title id="title">{contributions:,} contributions in the last 365 days and {stars:,} stars on public non-fork repositories</title>
 <rect width="720" height="124" rx="12" fill="#0D1117"/>
