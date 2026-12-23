@@ -3,7 +3,7 @@
 
 <div align="center">
 
-### Building intelligent systems. Making complex data useful.
+### Building AI evaluation tools, reliable CI, and applied ML systems.
 
 **Chennai, India** · AI & Data Science · Full Stack Development
 
@@ -31,115 +31,74 @@
 
 Chennai, India
 
-I connect machine learning, analytical modeling and thoughtful interfaces to build systems people can understand and use.
+I build developer tools for evaluating AI coding agents and improving CI, alongside applied machine-learning prototypes for science and decision support.
+
+**How I work** · I verify results with reproducible runs, keep evidence linked to decisions, and build in human review where decisions carry consequences.
 
 </td>
 </tr>
 </table>
 
-- **AI & machine learning:** computer vision, classification, forecasting and grounded AI applications.
-- **Data & analytics:** turning raw data into useful features, clear visualizations and evidence.
-- **Full stack:** Python services, TypeScript interfaces, databases and deployment workflows.
-- **Engineering values:** privacy, reproducibility, traceable decisions and human oversight.
-- **Recent work:** healthcare education, agricultural agents, exoplanet detection and decision-support prototypes.
-
-I enjoy the whole path from a difficult question to a working product: exploring the data, building the model, shaping the interface and testing how the pieces behave together.
-
-<details>
-<summary><b>A little more about how I work</b></summary>
-
-```python
-class Loktrishal:
-    role = "AI & Data Science Engineer | Full Stack Developer"
-    location = "Chennai, India"
-    focus = ["Machine Learning", "Computer Vision", "Data Visualization"]
-    build_with = ["Python", "TypeScript", "React", "FastAPI", "Flutter"]
-    care_about = ["Privacy", "Evidence", "Clear Interfaces", "Human Oversight"]
-    approach = "Understand → Build → Evaluate → Improve"
-```
-
-**What connects my projects:** useful intelligence, understandable outputs and clear boundaries between a demo, a model prediction and a real-world decision.
-
-</details>
-
 ## Featured projects
 
-<p><a href="https://github.com/loktrishal-05/kinsight"><img src="./assets/project-kinsight-3d.jpg" width="100%" alt="Conceptual 3D illustration of DNA and family counselling"></a></p>
+<p><img src="./assets/featured-projects.jpg" width="100%" alt="Six 3D illustrations for FlakeLedger, CodeKiln, eRTMAC-NWIS, KinSight, Solarda, and ExoDetect"></p>
 
-**Next.js · TypeScript · Multilingual UI**
+### FlakeLedger
 
-A multilingual navigator that explains inherited-risk screening in plain language and keeps genetic counselling in the loop. Built as a **fictional healthcare demo** with synthetic people and results.
+**TypeScript · Node.js · SonarQube**
 
-[Explore source](https://github.com/loktrishal-05/kinsight) · [Try the demo](https://kinsight-five.vercel.app)
+A CI tool that finds flaky tests with seeded runs, verifies proposed fixes by replaying failures, and records the evidence in an append-only ledger.
 
----
+[Repository](https://github.com/loktrishal-05/flakeledger) · [Run evidence](https://github.com/loktrishal-05/flakeledger/tree/main/runs/official-6h-2026-12-17)
 
-<p><a href="https://github.com/loktrishal-05/Solar-Da"><img src="./assets/project-solarda-3d.jpg" width="100%" alt="Conceptual 3D illustration of precision agriculture, plants and sensors"></a></p>
+### CodeKiln
 
-**TypeScript · Python · Gemini · Docker**
+**Python · Docker · Harbor**
 
-Safety-gated farm agents, a multilingual assistant, plant-disease vision and sensor forecasting. Uses **replayed data** and a deterministic safety engine to check proposed actions.
+Turns real repositories into benchmark tasks for AI coding agents. Runs each candidate in a sandbox and checks that the tests distinguish correct implementations from incorrect ones.
 
-[Explore source](https://github.com/loktrishal-05/Solar-Da) · [View the UI preview](https://solarda.vercel.app)
+[Repository](https://github.com/loktrishal-05/CodeKiln) · [Benchmark results](https://github.com/loktrishal-05/CodeKiln#results)
 
----
-
-<p><a href="https://github.com/loktrishal-05/exoplanet-detection"><img src="./assets/project-exodetect-3d.jpg" width="100%" alt="Conceptual 3D illustration of an exoplanet transit and light curve"></a></p>
-
-**Python · XGBoost · ONNX**
-
-Exoplanet candidate detection from noisy Kepler light curves, using transit features and a calibrated classifier. Built for **ISRO Bhartiya Antariksh Hackathon 2026**.
-
-[Explore source](https://github.com/loktrishal-05/exoplanet-detection) · [Try the demo](https://exodetect-isro-bah.netlify.app)
-
----
-
-<p><a href="https://github.com/loktrishal-05/legal-compliance-regulatory-workbench"><img src="./assets/project-legal-3d.jpg" width="100%" alt="Conceptual 3D illustration of contracts, evidence and balance scales"></a></p>
-
-**FastAPI · React · PostgreSQL**
-
-Contract intelligence, regulatory change and compliance workflows connecting documents, interpretations and accountable decisions. **In development**, with source checkpoints documented.
-
-[Explore source](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench) · [Read the architecture](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench#system-design)
-
----
-
-<p><a href="https://github.com/loktrishal-05/ertmac-nwis"><img src="./assets/project-nwis-3d.jpg" width="100%" alt="Conceptual 3D illustration of a geological cutaway and nearby wells"></a></p>
+### eRTMAC-NWIS
 
 **FastAPI · React · PostGIS · LangGraph**
 
-Nearby-well intelligence and advisory drilling support. The prototype uses **synthetic data and replayed telemetry**, with a human decision-maker.
+A nearby-well intelligence prototype for Smart India Hackathon 2026. It uses synthetic well records and replayed telemetry to support engineer review.
 
-[Explore source](https://github.com/loktrishal-05/ertmac-nwis) · [Read the prototype scope](https://github.com/loktrishal-05/ertmac-nwis#-problem)
+[Repository](https://github.com/loktrishal-05/ertmac-nwis)
 
----
+### KinSight
 
-<p><a href="https://github.com/loktrishal-05/EduNova"><img src="./assets/project-edunova-3d.jpg" width="100%" alt="Conceptual 3D illustration of biology, chemistry and physics worlds"></a></p>
+**Next.js · TypeScript · FastAPI**
 
-**Next.js · Three.js · React Three Fiber · GSAP**
+A seven-language demo that explains fictional carrier-screening results in plain language and helps couples prepare for genetic counselling.
 
-A gamified science-learning platform with biology, chemistry and physics worlds, 3D visuals, video quests and learning-progress interfaces.
+[Repository](https://github.com/loktrishal-05/kinsight) · [Live demo](https://kinsight-five.vercel.app/)
 
-[Explore source](https://github.com/loktrishal-05/EduNova) · [Visit the project](https://edu-nova-dun.vercel.app)
+### Solarda
 
+**TypeScript · Python · LangGraph · Docker**
+
+Farm agents propose irrigation, nutrient, climate, and disease responses from replayed data. A rule-based safety engine screens proposals and routes higher-risk actions to an agronomist.
+
+[Repository](https://github.com/loktrishal-05/Solar-Da) · [Web preview](https://solarda.vercel.app/)
+
+### ExoDetect
+
+**Python · XGBoost · ONNX Runtime Web**
+
+An exoplanet candidate classifier built from Kepler light curves for ISRO’s 2026 hackathon. The dashboard runs the trained model in the browser.
+
+[Repository](https://github.com/loktrishal-05/exoplanet-detection) · [Live demo](https://exodetect-isro-bah.netlify.app/)
 
 <details>
-<summary><b>More projects: healthcare web, analytics and creative development</b></summary>
+<summary><b>More projects</b></summary>
 
-| Project | What I built | Explore |
-|:--|:--|:--|
-| **Sri Ambal Healthcare** | A hospital website with appointment booking, doctor information and an AI chatbot. | [Source](https://github.com/loktrishal-05/sri-ambal-healthcare) · [Website](https://sri-ambal-healthcare.vercel.app) |
-| **Power BI** | A repository for data visualization work and a Power BI report. | [View repository](https://github.com/loktrishal-05/power-bi) |
-| **3D Portfolio** | My personal portfolio, built with Three.js, GSAP and JavaScript. | [Explore in 3D](https://loktrishal-portfolio-cinematic.vercel.app/) |
-
-</details>
-
-<details>
-<summary><b>Explore projects by domain</b></summary>
-
-- **Healthcare & education:** [KinSight](https://github.com/loktrishal-05/kinsight), [Sri Ambal Healthcare](https://github.com/loktrishal-05/sri-ambal-healthcare), [EduNova](https://github.com/loktrishal-05/EduNova).
-- **Agents & decision support:** [Solarda](https://github.com/loktrishal-05/Solar-Da), [Legal Assurance](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench), [NWIS](https://github.com/loktrishal-05/ertmac-nwis).
-- **Science & visualization:** [ExoDetect](https://github.com/loktrishal-05/exoplanet-detection), [Power BI](https://github.com/loktrishal-05/power-bi), [3D Portfolio](https://loktrishal-portfolio-cinematic.vercel.app/).
+- [Legal & Regulatory Assurance Platform](https://github.com/loktrishal-05/legal-compliance-regulatory-workbench) · Evidence-backed contract and compliance workflows.
+- [EduNova](https://github.com/loktrishal-05/EduNova) · Interactive 3D science-learning worlds.
+- [Sri Ambal Healthcare](https://github.com/loktrishal-05/sri-ambal-healthcare) · Hospital website and appointment booking.
+- [Power BI](https://github.com/loktrishal-05/power-bi) · Data visualization reports.
+- [3D Portfolio](https://loktrishal-portfolio-cinematic.vercel.app/) · Interactive Three.js portfolio.
 
 </details>
 
@@ -153,7 +112,7 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 
 <p><img src="./assets/toolbox-ai.png" width="100%" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Flask, PostgreSQL, MySQL and MongoDB"></p>
 
-**Analytics & AI tools:** Power BI · Pandas · NumPy · Jupyter · Gemini
+**Analytics & AI tools:** Power BI · Pandas · NumPy · Jupyter · XGBoost · ONNX Runtime · LangGraph
 
 ### ☁️ Cloud, Delivery & Design
 
@@ -220,7 +179,7 @@ A gamified science-learning platform with biology, chemistry and physics worlds,
 
 ## Let's connect
 
-I'm interested in conversations about **AI applications, data visualization, full stack engineering and thoughtful product experiences**.
+I'm interested in **AI agent evaluation, test reliability, applied machine learning, and full stack engineering**.
 
 <div align="center">
 
