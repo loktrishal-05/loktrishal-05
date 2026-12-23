@@ -13,14 +13,14 @@ I build tools for AI coding-agent evaluation and CI reliability, and bring appli
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/flakeledger"><img src="./assets/showcase-flakeledger.jpg" width="100%" alt="Cyan replay trace crossing a rack of test modules"></a><br>
+<a href="https://github.com/loktrishal-05/flakeledger"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-flakeledger.jpg" width="100%" alt="Cyan replay trace crossing a rack of test modules"></a><br>
 <strong><a href="https://github.com/loktrishal-05/flakeledger">FlakeLedger</a></strong><br>
 <sub>TypeScript · Node.js · SonarQube</sub>
 <p>Finds intermittent tests, replays failures to verify proposed fixes, and records the evidence.</p>
 <a href="https://github.com/loktrishal-05/flakeledger/tree/main/runs/official-6h-2026-12-17">Run evidence</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/CodeKiln"><img src="./assets/showcase-codekiln.jpg" width="100%" alt="Copper-lit test kiln and modular inspection gates"></a><br>
+<a href="https://github.com/loktrishal-05/CodeKiln"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-codekiln.jpg" width="100%" alt="Copper-lit test kiln and modular inspection gates"></a><br>
 <strong><a href="https://github.com/loktrishal-05/CodeKiln">CodeKiln</a></strong><br>
 <sub>Python · Docker · Harbor</sub>
 <p>Builds and verifies benchmark tasks for AI coding agents against real repositories.</p>
@@ -29,13 +29,13 @@ I build tools for AI coding-agent evaluation and CI reliability, and bring appli
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/ertmac-nwis"><img src="./assets/showcase-nwis.jpg" width="100%" alt="Layered geological cutaway with offset wells"></a><br>
+<a href="https://github.com/loktrishal-05/ertmac-nwis"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-nwis.jpg" width="100%" alt="Layered geological cutaway with offset wells"></a><br>
 <strong><a href="https://github.com/loktrishal-05/ertmac-nwis">eRTMAC-NWIS</a></strong><br>
 <sub>FastAPI · React · PostGIS · LangGraph</sub>
 <p>Explores nearby wells using synthetic records and replayed telemetry for engineer review.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/kinsight"><img src="./assets/showcase-kinsight.jpg" width="100%" alt="Frosted figures and a turquoise DNA helix"></a><br>
+<a href="https://github.com/loktrishal-05/kinsight"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-kinsight.jpg" width="100%" alt="Frosted figures and a turquoise DNA helix"></a><br>
 <strong><a href="https://github.com/loktrishal-05/kinsight">KinSight</a></strong><br>
 <sub>Next.js · TypeScript · FastAPI</sub>
 <p>Explains fictional carrier-screening results in seven languages and helps people prepare for counselling.</p>
@@ -44,14 +44,14 @@ I build tools for AI coding-agent evaluation and CI reliability, and bring appli
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/Solar-Da"><img src="./assets/showcase-solarda.jpg" width="100%" alt="Crop rows and a weather sensor"></a><br>
+<a href="https://github.com/loktrishal-05/Solar-Da"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-solarda.jpg" width="100%" alt="Crop rows and a weather sensor"></a><br>
 <strong><a href="https://github.com/loktrishal-05/Solar-Da">Solarda</a></strong><br>
 <sub>TypeScript · Python · LangGraph · Docker</sub>
 <p>Screens farm-agent recommendations through deterministic rules and agronomist review.</p>
 <a href="https://solarda.vercel.app/">Web preview</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/loktrishal-05/exoplanet-detection"><img src="./assets/showcase-exodetect.jpg" width="100%" alt="Planet transiting a star above a light curve"></a><br>
+<a href="https://github.com/loktrishal-05/exoplanet-detection"><img src="https://raw.githubusercontent.com/loktrishal-05/loktrishal-05/refs/heads/main/assets/showcase-exodetect.jpg" width="100%" alt="Planet transiting a star above a light curve"></a><br>
 <strong><a href="https://github.com/loktrishal-05/exoplanet-detection">ExoDetect</a></strong><br>
 <sub>Python · XGBoost · ONNX Runtime Web</sub>
 <p>Detects candidates in Kepler light curves and runs the trained model in the browser.</p>
