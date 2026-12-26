@@ -210,11 +210,11 @@ Exoplanet candidate detection from noisy Kepler light curves, using transit feat
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#113](https://github.com/loktrishal-05/flakeledger/pull/113) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-2. 💪 Opened PR [#113](https://github.com/loktrishal-05/flakeledger/pull/113) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-3. 🎉 Merged PR [#112](https://github.com/loktrishal-05/flakeledger/pull/112) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-4. 💪 Opened PR [#112](https://github.com/loktrishal-05/flakeledger/pull/112) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-5. 🎉 Merged PR [#111](https://github.com/loktrishal-05/flakeledger/pull/111) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+1. 💪 Opened PR [#114](https://github.com/loktrishal-05/flakeledger/pull/114) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+2. 🎉 Merged PR [#113](https://github.com/loktrishal-05/flakeledger/pull/113) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+3. 💪 Opened PR [#113](https://github.com/loktrishal-05/flakeledger/pull/113) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+4. 🎉 Merged PR [#112](https://github.com/loktrishal-05/flakeledger/pull/112) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+5. 💪 Opened PR [#112](https://github.com/loktrishal-05/flakeledger/pull/112) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
