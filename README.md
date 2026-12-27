@@ -210,11 +210,11 @@ Exoplanet candidate detection from noisy Kepler light curves, using transit feat
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#115](https://github.com/loktrishal-05/flakeledger/pull/115) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-2. 💪 Opened PR [#115](https://github.com/loktrishal-05/flakeledger/pull/115) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-3. 🎉 Merged PR [#114](https://github.com/loktrishal-05/flakeledger/pull/114) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-4. 💪 Opened PR [#114](https://github.com/loktrishal-05/flakeledger/pull/114) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
-5. 🎉 Merged PR [#113](https://github.com/loktrishal-05/flakeledger/pull/113) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+1. 💪 Opened PR [#1](https://github.com/loktrishal-05/exoplanet-detection/pull/1) in [loktrishal-05/exoplanet-detection](https://github.com/loktrishal-05/exoplanet-detection)
+2. 💪 Opened PR [#11](https://github.com/loktrishal-05/ertmac-nwis/pull/11) in [loktrishal-05/ertmac-nwis](https://github.com/loktrishal-05/ertmac-nwis)
+3. 💪 Opened PR [#3](https://github.com/loktrishal-05/loktrishal-portfolio-cinematic/pull/3) in [loktrishal-05/loktrishal-portfolio-cinematic](https://github.com/loktrishal-05/loktrishal-portfolio-cinematic)
+4. 🎉 Merged PR [#115](https://github.com/loktrishal-05/flakeledger/pull/115) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
+5. 💪 Opened PR [#115](https://github.com/loktrishal-05/flakeledger/pull/115) in [loktrishal-05/flakeledger](https://github.com/loktrishal-05/flakeledger)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
