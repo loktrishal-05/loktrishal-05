@@ -210,11 +210,11 @@ Exoplanet candidate detection from noisy Kepler light curves, using transit feat
 ## Recent public activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#47](https://github.com/loktrishal-05/proofmemory/pull/47) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
-2. 🗣 Commented on [#47](https://github.com/loktrishal-05/proofmemory/pull/47#issuecomment-8274993564) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
-3. 💪 Opened PR [#48](https://github.com/loktrishal-05/proofmemory/pull/48) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
-4. 🎉 Merged PR [#46](https://github.com/loktrishal-05/proofmemory/pull/46) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
-5. 💪 Opened PR [#47](https://github.com/loktrishal-05/proofmemory/pull/47) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
+1. 💪 Opened PR [#61](https://github.com/loktrishal-05/proofmemory/pull/61) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
+2. 🎉 Merged PR [#60](https://github.com/loktrishal-05/proofmemory/pull/60) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
+3. 💪 Opened PR [#60](https://github.com/loktrishal-05/proofmemory/pull/60) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
+4. 🎉 Merged PR [#59](https://github.com/loktrishal-05/proofmemory/pull/59) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
+5. 💪 Opened PR [#59](https://github.com/loktrishal-05/proofmemory/pull/59) in [loktrishal-05/proofmemory](https://github.com/loktrishal-05/proofmemory)
 <!--END_SECTION:activity-->
 
 <sub>Activity, contribution graphics and streaks refresh automatically through GitHub Actions.</sub>
